@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.2.11408.102
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Cannery.Conductor.Client", "Cannery.Conductor.Client\Cannery.Conductor.Client.csproj", "{E54309FC-BE77-9DEF-0839-22FD08112C52}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Cannery.Conductor.Client.Tests", "Cannery.Conductor.Client.Tests\Cannery.Conductor.Client.Tests.csproj", "{BD2E3765-84AE-079A-9C8B-B1260E5CA8A2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E54309FC-BE77-9DEF-0839-22FD08112C52}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E54309FC-BE77-9DEF-0839-22FD08112C52}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E54309FC-BE77-9DEF-0839-22FD08112C52}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E54309FC-BE77-9DEF-0839-22FD08112C52}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BD2E3765-84AE-079A-9C8B-B1260E5CA8A2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BD2E3765-84AE-079A-9C8B-B1260E5CA8A2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BD2E3765-84AE-079A-9C8B-B1260E5CA8A2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BD2E3765-84AE-079A-9C8B-B1260E5CA8A2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {394AC88B-6897-416E-B92F-1D370A044F06}
+	EndGlobalSection
+EndGlobal
